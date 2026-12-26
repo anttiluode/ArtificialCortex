@@ -1,6 +1,8 @@
 # The Artificial Cortex
 
-EDIT: We added spiral memory sub folder that contains very complex swr \ brain temperature dependent memory system. 
+EDIT: We added spiral memory sub folder. That is about : Return2Deerskin's sheets store time as distance: 
+a beat launches a ring, and a listener placed r cells out hears it r ticks later. That is a delay code,
+like the songbird's chain, and the ring dies at the edge. 
 
 EDIT: Added 'the_anchor'. Some mindblowing glitchy graphics in the live webcam filter. The svd is testing temporal stability 
 but most of the maths landed at known directions. Have yet to try it. There is gui version in the folder that uses the classes

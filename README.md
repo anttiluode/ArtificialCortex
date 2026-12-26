@@ -1,5 +1,7 @@
 # The Artificial Cortex
 
+EDIT: We added spiral memory sub folder that contains very complex swr \ brain temperature dependent memory system. 
+
 EDIT: Added 'the_anchor'. Some mindblowing glitchy graphics in the live webcam filter. The svd is testing temporal stability 
 but most of the maths landed at known directions. Have yet to try it. There is gui version in the folder that uses the classes
 and definitions from the other files as well. The picture below is not of the app. 
